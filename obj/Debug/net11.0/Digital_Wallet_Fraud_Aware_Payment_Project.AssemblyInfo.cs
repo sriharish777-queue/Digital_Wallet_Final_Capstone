@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Digital_Wallet_Fraud_Aware_Payment_Project")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+6d1017f53e18ab96394a0ac8c73daf6e53b9301a")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+3af6ad40ae042ccb9c2d555db749897fe9fcf245")]
 [assembly: System.Reflection.AssemblyProductAttribute("Digital_Wallet_Fraud_Aware_Payment_Project")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Digital_Wallet_Fraud_Aware_Payment_Project")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
