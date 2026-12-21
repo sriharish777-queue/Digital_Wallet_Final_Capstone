@@ -3,6 +3,7 @@ bin/
 obj/
 Debug/
 Release/
+CoverageReport/git rm -r --cached CoverageReport
 
 # Visual Studio files
 .vs/
