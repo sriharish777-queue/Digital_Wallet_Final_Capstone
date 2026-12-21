@@ -419,34 +419,7 @@ Use fresh test wallets and sufficient balance for the demonstrations, and use th
 
 Jira tracks epics, user stories, tasks, subtasks and story points. Include the completed sprint board and burndown chart if available. Retain genuine sprint tags (`sprint-1`, `sprint-2`, `sprint-3`) on the corresponding milestones; do not manufacture historical milestones.
 
-## 13. Screenshot evidence
-
-Create a `Screenshots/` directory and capture genuine output from the running application. The case study asks for screenshots but does not prescribe an exact count. The following filenames are recommended.
-
-| File | What it should show |
-| --- | --- |
-| `01-er-diagram.png` | All seven entities and their relationships |
-| `02-main-menu.png` | Console menu and available operations |
-| `03-user-wallet.png` | User registration and automatically created wallet |
-| `04-transfer-ledger.png` | Successful transfer, fee and corresponding debit/credit entries |
-| `05-rollback.png` | Forced failure test and unchanged balances |
-| `06-fraud-kyc.png` | Sixth transfer's fraud alert and KYC rejection (split into two images if needed) |
-| `07-wallet-reports.png` | Monthly or date-range statement, daily merchant volume and fraud percentage (split if needed) |
-| `08-nunit-results.png` | Final run: 50 tests, 50 passed, zero failed |
-| `09-coverage-report.png` | Filtered report showing 87% line and 74% branch coverage |
-| `10-jira-board.png` | Three sprint milestones and task status |
-
-After saving each screenshot, uncomment the corresponding Markdown image line below. Do not publish screenshots containing passwords, real financial account details or personal customer information.
-
-<!-- ![Main menu](Screenshots/02-main-menu.png) -->
-<!-- ![User registration and wallet](Screenshots/03-user-wallet.png) -->
-<!-- ![Transfer and ledger](Screenshots/04-transfer-ledger.png) -->
-<!-- ![Rollback demo](Screenshots/05-rollback.png) -->
-<!-- ![Fraud and KYC demo](Screenshots/06-fraud-kyc.png) -->
-<!-- ![Reports](Screenshots/07-wallet-reports.png) -->
-<!-- ![Jira sprint board](Screenshots/10-jira-board.png) -->
-
-## 14. Assumptions and limitations
+## 13. Assumptions and limitations
 
 - This is an educational console-based prototype, not a real-money production payment platform.
 - Values are stored and calculated with decimal monetary types.
@@ -458,11 +431,11 @@ After saving each screenshot, uncomment the corresponding Markdown image line be
 - The automated testing strategy combines unit-style mocking and SQL Server integration tests. The filtered coverage report excludes menu rendering and startup code.
 - Actual full-project coverage is not stated unless measured and recorded separately.
 
-## 15. AI usage disclosure
+## 14. AI usage disclosure
 
 ChatGPT was used as an assistance tool during requirements interpretation, C# implementation, SQL query drafting, debugging, test-case design and documentation. The project author is responsible for reviewing the resulting code, running tests locally, verifying their outputs and explaining the implemented logic during the capstone review.
 
-## 16. Final submission checklist
+## 15. Final submission checklist
 
 - [ ] Submit the final ER diagram and schema/constraints scripts.
 - [ ] Include sample data and report queries/view definition.
