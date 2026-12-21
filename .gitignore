@@ -1,0 +1,33 @@
+# .NET build files
+bin/
+obj/
+Debug/
+Release/
+
+# Visual Studio files
+.vs/
+*.user
+*.suo
+
+# VS Code settings
+.vscode/
+
+# Unit testing generated files
+TestResults/
+*.trx
+*.coverage
+*.coveragexml
+coverage.cobertura.xml
+
+# Temporary files
+*.tmp
+*.log
+
+# Environment variables and secrets
+.env
+.env.*
+appsettings.Development.json
+
+# Operating system files
+.DS_Store
+Thumbs.db
